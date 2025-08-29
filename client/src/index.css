@@ -1,0 +1,69 @@
+body {
+  width: 640px;
+  margin: auto;
+  box-sizing: border-box;
+}
+
+.App h1 {
+  text-align: center;
+}
+
+.App h2 {
+  text-align: center;
+}
+
+.form-item {
+  text-align: left;
+}
+
+.form-item input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+}
+
+.btn-submit {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-submit button {
+  width: 100%;
+  padding: 5px;
+}
+
+.transaction-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.expense {
+  width: 100%;
+  text-align: left;
+}
+
+.income {
+  width: 100%;
+  text-align: left;
+}
+
+.btn-delete button {
+  align-items: center;
+  margin-left: 45px;
+  margin-top: 5px;
+  padding: 7px;
+}
+
+.title-income {
+  font-weight: 800;
+  margin-bottom: 5px;
+}
